@@ -22,7 +22,9 @@
       "nombre": "Aquí Estoy",
       "corta": "Recordatorios",
       "descripcion": "Recordatorios para cuando llegas a un lugar. llegas a la cochera y tienes que llevarte agua a casa y cuando llegas a la casa se te ha olvidado, con esta app no volverá a pasar",
-      "capturas": [],
+      "capturas": [
+        "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.almeria53.aquiestoy/captura_1796498325521_0.jpg"
+      ],
       "categoria": "Estilo de vida",
       "apk": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/apks/com.almeria53.aquiestoy.apk",
       "version": "1.4",
