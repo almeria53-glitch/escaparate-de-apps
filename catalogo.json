@@ -1,1 +1,21 @@
-{"frase":"","apps":[]}
+{
+  "frase": "",
+  "apps": [
+    {
+      "paquete": "es.almeria53.mismedicinas",
+      "nombre": "MisMedicinas",
+      "corta": "Recordatorio",
+      "descripcion": "Recuerda tus medicamentos totalmente personalizado, incluso se puede posponer por voz si en el momento de la toma te pilla ocupad@.\nNO HAY INTERNET. TU MEDICACIÓN ES TUYA Y DE NADIE MÁS",
+      "capturas": [
+        "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/es.almeria53.mismedicinas/captura_1796496618644_0.jpg"
+      ],
+      "categoria": "Salud y Bienestar",
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/apks/es.almeria53.mismedicinas.apk",
+      "version": "1.1",
+      "codigo": 2,
+      "tamanoMb": 1.7,
+      "actualizado": "2026-12-05",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/es.almeria53.mismedicinas/icono_1796496618644.png"
+    }
+  ]
+}
