@@ -16,6 +16,21 @@
       "tamanoMb": 1.7,
       "actualizado": "2026-12-05",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/es.almeria53.mismedicinas/icono_1796496618644.png"
+    },
+    {
+      "paquete": "com.almeria53.aquiestoy",
+      "nombre": "Aquí Estoy",
+      "corta": "Recordatorios",
+      "descripcion": "Recordatorios para cuando llegas a un lugar. llegas a la cochera y tienes que llevarte agua a casa y cuando llegas a la casa se te ha olvidado, con esta app no volverá a pasar",
+      "capturas": [],
+      "categoria": "Estilo de vida",
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/apks/com.almeria53.aquiestoy.apk",
+      "version": "1.4",
+      "codigo": 7,
+      "tamanoMb": 1.3,
+      "actualizado": "2026-12-05",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.almeria53.aquiestoy/icono_1796497770465.png",
+      "video": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.almeria53.aquiestoy/video_1796497770465.mp4"
     }
   ]
 }
