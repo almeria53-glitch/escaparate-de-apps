@@ -47,6 +47,19 @@
       "tamanoMb": 1.9,
       "actualizado": "2026-12-05",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.almeria53.gasolinera53/icono_1796498004772.png"
+    },
+    {
+      "paquete": "es.micompra",
+      "nombre": "Mi compra",
+      "corta": "",
+      "descripcion": "",
+      "capturas": [],
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/apks/es.micompra.apk",
+      "version": "1.3",
+      "codigo": 4,
+      "tamanoMb": 9.7,
+      "actualizado": "2026-12-05",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/es.micompra/icono_1796504768252.png"
     }
   ]
 }
