@@ -31,6 +31,20 @@
       "actualizado": "2026-12-05",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.almeria53.aquiestoy/icono_1796497770465.png",
       "video": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.almeria53.aquiestoy/video_1796497770465.mp4"
+    },
+    {
+      "paquete": "com.almeria53.gasolinera53",
+      "nombre": "Gasolinera 53",
+      "corta": "Buscador",
+      "descripcion": "busca todos los precios las distancias y si están abiertas o cerradas",
+      "capturas": [],
+      "categoria": "viajes y guías",
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/apks/com.almeria53.gasolinera53.apk",
+      "version": "1.0",
+      "codigo": 1,
+      "tamanoMb": 1.9,
+      "actualizado": "2026-12-05",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.almeria53.gasolinera53/icono_1796498004772.png"
     }
   ]
 }
