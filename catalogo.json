@@ -60,6 +60,19 @@
       "tamanoMb": 9.7,
       "actualizado": "2026-12-05",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/es.micompra/icono_1796504768252.png"
+    },
+    {
+      "paquete": "com.mariadelmar.alarma",
+      "nombre": "Alarma difícil",
+      "corta": "Despierta",
+      "descripcion": "¿tienes dificultad para despertar?. Con Alarma difícil ya no lo vas a tener. o te levantas o tiras el móvil por la ventana",
+      "capturas": [],
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/apks/com.mariadelmar.alarma.apk",
+      "version": "2.0",
+      "codigo": 2,
+      "tamanoMb": 0.8,
+      "actualizado": "2026-12-05",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.mariadelmar.alarma/icono_1796505900131.png"
     }
   ]
 }
