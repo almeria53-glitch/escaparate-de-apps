@@ -74,6 +74,19 @@
       "actualizado": "2026-12-05",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.mariadelmar.alarma/icono_1796505900131.png",
       "categoria": "Herramientas"
+    },
+    {
+      "paquete": "es.bingolujo",
+      "nombre": "Bingo",
+      "corta": "Bingo",
+      "descripcion": "Evita que se te caigan las bolitas",
+      "capturas": [],
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/apks/es.bingolujo.apk",
+      "version": "1.1",
+      "codigo": 2,
+      "tamanoMb": 0,
+      "actualizado": "2026-12-11",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/es.bingolujo/icono_1797001125558.png"
     }
   ]
 }
