@@ -86,6 +86,19 @@
       "tamanoMb": 0.6,
       "actualizado": "2026-12-16",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/es.almeria53.cuatroenraya/icono_1797448064019.png"
+    },
+    {
+      "paquete": "com.almeria53.gasolinera53",
+      "nombre": "Gasolinera 53",
+      "corta": "precios",
+      "descripcion": "el ministerio había cambiado su dirección y dejó de suministrar precios, ahora esta corregido",
+      "capturas": [],
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/apks/com.almeria53.gasolinera53.apk",
+      "version": "1.1",
+      "codigo": 2,
+      "tamanoMb": 1.9,
+      "actualizado": "2026-12-16",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/com.almeria53.gasolinera53/icono_1797449530673.png"
     }
   ]
 }
