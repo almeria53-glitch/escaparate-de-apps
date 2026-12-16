@@ -87,6 +87,19 @@
       "tamanoMb": 0,
       "actualizado": "2026-12-11",
       "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/es.bingolujo/icono_1797001125558.png"
+    },
+    {
+      "paquete": "es.almeria53.cuatroenraya",
+      "nombre": "Cuatro en Raya 53",
+      "corta": "",
+      "descripcion": "",
+      "capturas": [],
+      "apk": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/apks/es.almeria53.cuatroenraya.apk",
+      "version": "1.0",
+      "codigo": 1,
+      "tamanoMb": 0.6,
+      "actualizado": "2026-12-16",
+      "icono": "https://raw.githubusercontent.com/almeria53-glitch/escaparate-de-apps/main/imagenes/es.almeria53.cuatroenraya/icono_1797448064019.png"
     }
   ]
 }
